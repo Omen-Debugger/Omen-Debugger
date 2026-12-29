@@ -1,3 +1,4 @@
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/59c7b6ac-c854-4e28-ad50-8f538ac8e5a7" />
 # Hi, I'm Vedant Wagh 👋
 
 ### Electronics & Telecommunication Engineer | Software Development | Aspiring DevOps Engineer
