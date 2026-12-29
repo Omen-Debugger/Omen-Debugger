@@ -38,7 +38,7 @@ A Flask-based web application for AWS EC2 virtual machine provisioning and S3 cl
 ### 📫 Connect With Me
 
 - **GitHub:** [Omen-Debugger](https://github.com/Omen-Debugger)
-- **LinkedIn:** [Add your LinkedIn profile URL here]
+- **LinkedIn:** [Vedant Wagh](https://www.linkedin.com/in/vedant-wagh-24ba95317/)
 
 ---
 
